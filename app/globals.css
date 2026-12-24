@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-text-size-adjust:100%}
+body{@apply bg-ink text-paper font-sans antialiased;min-width:320px;overflow-x:hidden}
+img,video,iframe{max-width:100%}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+:focus-visible{outline:1px solid #a9858d;outline-offset:4px}
+/* Large screens: every size is in rem, so the whole layout grows with the display. */
+@media(min-width:1440px){html{font-size:max(16px,min(1.11vw,2vh))}}
+@media(max-width:640px){html{scroll-padding-top:4.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
